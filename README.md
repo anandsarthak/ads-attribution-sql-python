@@ -1,5 +1,7 @@
 # Multi-Touch Attribution & ROAS Audit for Google, Meta & TikTok Ads (SQL + Python)
 
+By **Sarthak Anand**
+
 > **Sample project with synthetic data.** Northpeak Outdoor is a fictional DTC brand; orders, touchpoints and spend are generated.
 
 - **Read the executed notebook:** https://anandsarthak.github.io/ads-attribution-sql-python/
@@ -41,3 +43,7 @@ Run it
   jupyter notebook Attribution_Analysis.ipynb   (run from this folder, then Run All)
 Data is synthetic. Brand is fictional.
 ```
+
+## Copyright
+
+© 2026 Sarthak Anand. All rights reserved. Published for viewing only: please do not copy, reuse or present any part of it as your own. See [LICENSE](LICENSE).
