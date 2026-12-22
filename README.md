@@ -33,7 +33,7 @@ Files
                                platform reconciliation, paths and weekly trend.
   data/                        orders.csv, touchpoints.csv, ad_spend_daily.csv (synthetic).
   requirements.txt             Python packages.
-  Case_Study.pdf               Portfolio write-up with ready-to-paste Upwork text.
+  Case_Study.pdf               Portfolio write-up of the project.
   cover.png                    1600x1200 portfolio thumbnail.
 
 Run it
